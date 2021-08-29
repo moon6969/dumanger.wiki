@@ -1,0 +1,1 @@
+Must send init command 0x30 first
